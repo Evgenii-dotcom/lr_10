@@ -50,9 +50,6 @@ cd task-7-graceful-shutdown
 go run main.go
 uvicorn main:app
 ```
-- Go Gin: Swagger UI доступен по адресу http://localhost:8080/swagger/index.html
-- FastAPI: Документация доступна по адресу http://localhost:8000/docs
-- Graceful shutdown проверяется при остановке сервера (Ctrl+C)
 
 ### 4. Задание P1 — gRPC Go + Python
 
